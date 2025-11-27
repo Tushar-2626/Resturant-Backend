@@ -4,8 +4,7 @@ import dotenv from 'dotenv';
 import {dbConnection} from "./database/dbConnection.js"
 import { errorMiddleware } from './error/error.js';
 import reservationRouter from './routes/reservationRoute.js';
-import cors from 'cors';
-import dotenv from 'dotenv';
+import mongoose from 'mongoose';
 
 
 const app = express();
